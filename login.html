@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | FreshCart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container section">
+    <div class="auth"><h1>Welcome back</h1>
+      <form id="auth-form"><div class="fields"><label>Email<input name="email" type="email" required ></label><label>Password<input name="password" type="password" required minlength="8" data-secret></label></div>
+        <label><input type="checkbox" id="show"> Show password</label><br><label><input type="checkbox" name="remember"> Remember me</label><br><button class="btn">Login</button></form>
+      <p id="auth-msg" role="alert"></p><p>New here? <a href="register.html"><u>Register</u></a></p>
+      <small>Demo only. Do not use a real password.</small></div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

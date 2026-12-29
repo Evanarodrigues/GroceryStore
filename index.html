@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | FreshCart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container">
+    <section class="section hero">
+      <div>
+        <h1>Fresh groceries, Happy living.</h1>
+        <p>Bring home the goodness of fresh fruits, vegetables and everyday essentials. Quality groceries, delivered right to your doorstep.</p>
+        <a href="products.html" class="btn">Shop Now</a>
+        <a href="#categories" class="btn btn-outline">Explore Categories</a>
+      </div>
+      <div class="hero-art">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Culinary%20fruits%20front%20view.jpg?width=600" alt="Assorted fresh fruits">
+        <span class="float">🌿 Up to 27% off today</span>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <h2>Shop by category</h2>
+      <div class="categories">
+        <a class="category" href="products.html?category=Fruits"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Apple.jpg?width=600" alt="Red apple">Fruits</a>
+        <a class="category" href="products.html?category=Vegetables"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tomatoes.jpg?width=600" alt="Tomatoes">Vegetables</a>
+        <a class="category" href="products.html?category=Dairy%20Products"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Milk%20glass.jpg?width=600" alt="Glass of milk">Dairy Products</a>
+        <a class="category" href="products.html?category=Bakery"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fresh%20made%20bread%2005.jpg?width=600" alt="Fresh bread">Bakery</a>
+        <a class="category" href="products.html?category=Beverages"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Orange%20juice%201%20edit1.jpg?width=600" alt="Orange juice">Beverages</a>
+        <a class="category" href="products.html?category=Snacks"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Potato%20Chips.jpg?width=600" alt="Potato chips">Snacks</a>
+      </div>
+    </section>
+
+    <section class="section"><h2>Featured products</h2><div class="grid" id="featured"></div></section>
+    <section class="section"><h2>Best sellers</h2><div class="grid" id="best"></div></section>
+
+    <section class="promo">
+      <h2>Fresh Deals, Better Meals!</h2>
+      <p>Save up to 27% on selected groceries.</p>
+      <a href="products.html" class="btn">Shop the deals</a>
+    </section>
+
+    <section class="section"><h2>Why choose FreshCart?</h2><div class="why">
+        <div><h3>Fresh Quality</h3><p>Carefully picked produce.</p></div>
+        <div><h3>Affordable Prices</h3><p>Everyday value and regular offers.</p></div>
+        <div><h3>Fast Delivery</h3><p>Choose a slot that suits you.</p></div>
+        <div><h3>Easy Shopping</h3><p>Add to cart in one click.</p></div>
+    </div></section>
+
+    <section class="section newsletter">
+      <h2>Get fresh offers in your inbox</h2>
+      <form id="newsletter">
+        <input type="email" required placeholder="Your email" aria-label="Your email">
+        <button class="btn">Subscribe</button>
+      </form>
+      <p id="news-msg" role="status"></p>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

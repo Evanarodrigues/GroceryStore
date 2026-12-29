@@ -1,0 +1,13 @@
+.row,.summary,.order,.empty{background:var(--white);border-radius:18px;padding:16px;margin-top:14px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.row img{width:84px;height:84px;object-fit:contain}
+.row>div:nth-child(2){flex:1;min-width:140px}
+.stepper{display:flex;gap:12px;align-items:center}
+.stepper button{width:40px;height:40px;border-radius:50%;border:1px solid var(--green);background:var(--light);cursor:pointer;font-size:1.2rem}
+.remove{background:none;border:0;text-decoration:underline;cursor:pointer;color:var(--text);padding:10px}
+.summary{text-align:right}
+.empty{text-align:center;padding:48px 16px}
+.order ul{padding-left:20px}
+.timeline{display:flex;list-style:none;gap:6px;margin-top:14px;font-size:.85rem;text-align:center}
+.timeline li{flex:1;border-top:6px solid var(--light);padding-top:6px;color:var(--muted)}
+.timeline .done{border-color:var(--green);color:var(--text);font-weight:800}

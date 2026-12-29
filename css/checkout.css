@@ -1,0 +1,7 @@
+.split{display:grid;grid-template-columns:2fr 1fr;gap:24px;align-items:start}
+.panel{background:var(--white);border-radius:20px;padding:22px}
+.fields{display:grid;gap:12px}
+.fields label{display:grid;gap:4px;font-weight:700}
+.fields input,.fields select,.fields textarea{font:inherit;width:100%;padding:11px 14px;border:1px solid var(--lime);border-radius:14px;background:var(--white)}
+details{margin-top:10px}
+@media(max-width:760px){.split{grid-template-columns:1fr}}

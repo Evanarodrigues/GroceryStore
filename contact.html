@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | FreshCart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container section">
+    <h1>Contact us</h1>
+    <div class="split">
+      <form class="panel fields" id="contact-form"><label>Full name<input name="name" type="text" required ></label><label>Phone<input name="phone" type="tel" required pattern="[6-9][0-9]{9}" title="10-digit mobile number"></label><label>Email<input name="email" type="email" required ></label><label>Subject<input name="subject" type="text" required ></label>
+        <label>Message<textarea name="message" rows="4" required></textarea></label>
+        <button class="btn">Send message</button><p id="contact-msg" role="status"></p></form>
+      <div class="panel"><h2>Support</h2><p>support@freshcart.example<br>+91 00000 00000<br>Business address: to be added<br>Hours: 9 AM to 8 PM</p>
+        <details><summary>How much is delivery?</summary>₹30, free on orders of ₹299 or more.</details>
+        <details><summary>Do you take payments?</summary>No. This is a demo store.</details>
+        <details><summary>Is order tracking real?</summary>No. The statuses are simulated.</details></div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

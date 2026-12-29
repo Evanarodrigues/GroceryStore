@@ -1,0 +1,56 @@
+/* Shared styles: colours, typography, header, footer, cards, buttons */
+:root{--green:#286B45;--dark:#1D5134;--lime:#A8C96A;--cream:#FFF8EB;--coral:#F17B55;--sun:#F4C95D;--text:#26382D;--muted:#58645B;--white:#fff;--light:#EDF5E8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Nunito Sans",Arial,sans-serif;background:var(--cream);color:var(--text);line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.2}
+.container{width:min(1180px,92%);margin:0 auto}
+.section{padding:56px 0}
+.section h2{font-size:clamp(1.6rem,4vw,2.1rem);margin-bottom:24px}
+
+.btn{display:inline-block;border:2px solid var(--green);border-radius:30px;padding:10px 24px;background:var(--green);color:var(--white);font:700 1rem inherit;font-family:inherit;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--dark)}
+.btn-outline{background:transparent;color:var(--green)}
+.btn-outline:hover{color:var(--white)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+input{font:inherit;padding:10px 18px;border:1px solid var(--lime);border-radius:30px;min-width:0;background:var(--white)}
+
+/* Header */
+#site-header{background:var(--white);position:sticky;top:0;z-index:5;box-shadow:0 2px 14px #26382d14}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;padding:14px 0}
+.logo{font-size:1.6rem;font-weight:800;color:var(--dark)}
+.logo span{color:var(--coral)}
+.nav-links{display:flex;gap:18px;font-weight:700}
+.nav-links a:hover,.nav-links .active{color:var(--green);border-bottom:3px solid var(--lime)}
+.search{flex:1;display:flex;min-width:180px}
+.search input{width:100%}
+.cart-link{background:var(--light);padding:8px 16px;border-radius:30px;font-weight:700}
+#cart-count{background:var(--coral);color:var(--text);border-radius:20px;padding:1px 8px}
+.menu-btn{display:none}
+
+/* Product cards (used again in Stage 2) */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+.card{background:var(--white);border-radius:20px;padding:12px;box-shadow:0 8px 24px #26382d14;display:flex;flex-direction:column;position:relative;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card img{width:100%;aspect-ratio:1;object-fit:contain;border-radius:14px;background:var(--white)}
+.card small{color:var(--muted);margin-top:10px}
+.badge{position:absolute;top:18px;left:18px;background:var(--sun);border-radius:20px;padding:2px 10px;font-weight:800;font-size:.8rem}
+.price{display:flex;gap:10px;align-items:baseline;margin:4px 0 12px;font-weight:800;font-size:1.2rem}
+.price del{color:var(--muted);font-weight:400;font-size:.95rem}
+.card .btn{margin-top:auto}
+
+/* Footer */
+#site-footer{background:var(--dark);color:var(--cream);padding:44px 0 20px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.footer-grid a{display:block}
+.footer-grid a:hover{color:var(--sun)}
+.copy{border-top:1px solid #ffffff33;margin-top:28px;padding-top:16px;font-size:.85rem}
+.copy a{text-decoration:underline}
+
+@media(max-width:860px){
+  .menu-btn{display:block;margin-left:auto;padding:6px 14px}
+  .nav-links{display:none;width:100%;flex-direction:column;order:5}
+  .nav-links.open{display:flex}
+  .search{order:4;flex-basis:100%}
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products | FreshCart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/products.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container section">
+    <h1>All products</h1>
+    <form class="filters" id="filters">
+      <input name="q" type="search" placeholder="Search by name" aria-label="Search by name">
+      <select name="category" aria-label="Category"><option value="">All categories</option></select>
+      <input name="min" type="number" min="0" placeholder="Min ₹" aria-label="Minimum price">
+      <input name="max" type="number" min="0" placeholder="Max ₹" aria-label="Maximum price">
+      <select name="sort" aria-label="Sort"><option value="popular">Most popular</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option></select>
+      <button type="reset" class="btn btn-outline">Clear filters</button>
+    </form>
+    <div class="grid" id="results"></div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
